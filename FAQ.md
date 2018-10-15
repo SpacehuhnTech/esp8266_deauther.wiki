@@ -3,6 +3,7 @@
 ![Please don't](https://pbs.twimg.com/media/Dgn7wrnV4AEJZqr.jpg)
 
 ## Overview
+- [Timeout error](#timeout-error)
 - [How to Reset / I forgot the password](#how-to-do-a-reset)
 - [5GHz Support](#5ghz-support)
 - [ESP32 and ESP8285 Support](#esp32-and-esp8285-support)
@@ -16,7 +17,17 @@
 - [espcom error](#espcom-error)
 - [Language doesn't change](#language-doesnt-change)
 - [Error writing/saving/reading file](#error-writingsavingreading-file)
-- [Timeout error](#timeout-error)
+
+## Timeout error
+A typical message you get in the web interface is the red `ERROR timeout loading file ...` message.  
+Don't worry!  
+It tells you that a transmission in the background failed.  
+This can happen because: 
+- The ESP8266 web server is just randomly unreliable (nothing you can do here, just try again or use the OLED and buttons)
+- The WiFi around is very crowded and transmissions are not reliable because of the high traffic (try changing the channel in the settings and restart, or use it in a less crowded area)
+- You started an attack and the ESP8266 had to change the channel (you might have to reconnect manually)
+- You're scanning for stations (you can reconnect once the scan is finished)
+- You're attacking multiple targets and the ESP8266 has to change the WiFi channel constantly (you will have to restart to reconnect)
 
 ## How to do a Reset
 If you just want to reset the settings you can open a serial connection and type in `reset`.  
@@ -97,15 +108,4 @@ Or open `192.168.4.1/lang/default.lang` and reload it one or two times.
 ## Error writing/saving/reading file
 If you get message like `Error saving file` or something similar over serial, there is probably something wrong with the SPIFFS. It happens sometimes that the file system get corrupted for some reason. Usually you can fix it by running the `format` command and then restarting the device.  
 If the error persists, please be sure that your [upload settings](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#upload-settings) are correct, especially the [flash size](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#flash-size).  
-
-## Timeout error
-A typical message you get in the web interface is the red `ERROR timeout loading file ...` message.  
-Don't worry!  
-It tells you that a transmission in the background failed.  
-This can happen because: 
-- The ESP8266 web server is just randomly unreliable (nothing you can do here, just try again or use the OLED and buttons)
-- The WiFi around is very crowded and transmissions are not reliable because of the high traffic (try changing the channel in the settings and restart, or use it in a less crowded area)
-- You started an attack and the ESP8266 had to change the channel (you might have to reconnect manually)
-- You're scanning for stations (you can reconnect once the scan is finished)
-- You're attacking multiple targets and the ESP8266 has to change the WiFi channel constantly (you will have to restart to reconnect)
  

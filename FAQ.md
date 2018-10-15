@@ -28,6 +28,7 @@ This can happen because:
 - You started an attack and the ESP8266 had to change the channel (you might have to reconnect manually)
 - You're scanning for stations (you can reconnect once the scan is finished)
 - You're attacking multiple targets and the ESP8266 has to change the WiFi channel constantly (you will have to restart to reconnect)
+- The ESP8266 crashed - in this case, please look at [Serial usage](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial) for further debugging.
 
 ## How to do a Reset
 If you just want to reset the settings you can open a serial connection and type in `reset`.  

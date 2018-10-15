@@ -42,6 +42,7 @@
 - [espcom error](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#espcom-error)
 - [Language doesn't change](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#language-doesnt-change)
 - [Error writing/saving/reading file](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#error-writingsavingreading-file)
+- [[AP] request: ... NOT FOUND](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#ap-request--not-found)
 
 ### 6. [Projects](https://github.com/spacehuhn/esp8266_deauther/wiki/Projects)
 - [Deauthing Sandals](https://github.com/spacehuhn/esp8266_deauther/wiki/Projects#deauthing-sandals)

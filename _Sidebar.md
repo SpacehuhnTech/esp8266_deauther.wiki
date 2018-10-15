@@ -28,6 +28,7 @@
 
 ### 5. [FAQ](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ) 
 - [Timeout Error](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#timeout-error)
+- [Compiler error .irom0.text will not fit in region](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#compiler-error-irom0text-will-not-fit-in-region)
 - [How to Reset / I forgot the password](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#how-to-do-a-reset)
 - [5GHz Support](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#5ghz-support)
 - [ESP32 and ESP8285 Support](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#esp32-and-esp8285-support)

@@ -18,6 +18,7 @@
 - [espcom error](#espcom-error)
 - [Language doesn't change](#language-doesnt-change)
 - [Error writing/saving/reading file](#error-writingsavingreading-file)
+- [[AP] request: ... NOT FOUND](#ap-request--not-found)
 
 ## Timeout error
 A typical message you get in the web interface is the red `ERROR timeout loading file ...` message.  
@@ -120,4 +121,9 @@ Or open `192.168.4.1/lang/default.lang` and reload it one or two times.
 ## Error writing/saving/reading file
 If you get message like `Error saving file` or something similar over serial, there is probably something wrong with the SPIFFS. It happens sometimes that the file system get corrupted for some reason. Usually you can fix it by running the `format` command and then restarting the device.  
 If the error persists, please be sure that your [upload settings](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#upload-settings) are correct, especially the [flash size](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#flash-size).  
- 
+
+## [AP] request: ... NOT FOUND
+This message pops up in the serial command line interface on versions 2.0.0 - 2.0.6.  
+In version 2.1.0 it's commented out, due to the big amount of people that reported it as a error.  
+The tells you that a file was requested by the client, that wasn't found in the ESP8266 memory.  
+This usually occurs because client devices want to check whether or not the network has a connection to the internet.  

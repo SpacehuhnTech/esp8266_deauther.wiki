@@ -4,6 +4,7 @@
 
 ## Overview
 - [Timeout error](#timeout-error)
+- [Compiler error .irom0.text will not fit in region](#compiler-error-irom0text-will-not-fit-in-region)
 - [How to Reset / I forgot the password](#how-to-do-a-reset)
 - [5GHz Support](#5ghz-support)
 - [ESP32 and ESP8285 Support](#esp32-and-esp8285-support)
@@ -29,6 +30,16 @@ This can happen because:
 - You're scanning for stations (you can reconnect once the scan is finished)
 - You're attacking multiple targets and the ESP8266 has to change the WiFi channel constantly (you will have to restart to reconnect)
 - The ESP8266 crashed - in this case, please look at [Serial usage](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial) for further debugging.
+
+## Compiler error .irom0.text will not fit in region
+An often encoutered error by beginners is `.irom0.text' will not fit in region`.  
+This error tells you that the compiled sketch doesn't fit in the flash size you selected.  
+
+Most of the time it's caused by the user selecting 512kb flash size, which is the default size for the generic esp8266 board.  
+
+**So be sure to use the correct [upload settings](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#upload-settings)**  
+
+Arduino usually prints a very long and unreadable compiler error message, but don't let it confuse you. Most of those are warnings rather than errors.
 
 ## How to do a Reset
 If you just want to reset the settings you can open a serial connection and type in `reset`.  

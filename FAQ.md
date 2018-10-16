@@ -129,5 +129,5 @@ If the error persists, please be sure that your [upload settings](https://github
 ## [AP] request: ... NOT FOUND
 This message pops up in the serial command line interface on versions 2.0.0 - 2.0.6.  
 In version 2.1.0 it's commented out, due to the big amount of people that reported it as a error.  
-The tells you that a file was requested by the client, that wasn't found in the ESP8266 memory.  
+It tells you that a file was requested by the client, that couldn't be found in the ESP8266 memory.  
 This usually occurs because client devices want to check whether or not the network has a connection to the internet.  

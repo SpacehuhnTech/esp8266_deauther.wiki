@@ -27,6 +27,7 @@
 - [Serial](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial)
 
 ### 5. [FAQ](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ) 
+- [How to ask a question](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#how-to-ask-a-question)
 - [Timeout Error](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#timeout-error)
 - [Compiler error .irom0.text will not fit in region](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#compiler-error-irom0text-will-not-fit-in-region)
 - [How to Reset / I forgot the password](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#how-to-do-a-reset)

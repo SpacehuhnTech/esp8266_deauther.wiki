@@ -44,6 +44,7 @@
 - [Language doesn't change](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#language-doesnt-change)
 - [Error writing/saving/reading file](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#error-writingsavingreading-file)
 - [[AP] request: ... NOT FOUND](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#ap-request--not-found)
+- [Attack stops after a while](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ#attack-stops-after-a-while)
 
 ### 6. [Projects](https://github.com/spacehuhn/esp8266_deauther/wiki/Projects)
 - [Deauthing Sandals](https://github.com/spacehuhn/esp8266_deauther/wiki/Projects#deauthing-sandals)

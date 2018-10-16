@@ -3,6 +3,7 @@
 ![Please don't](https://pbs.twimg.com/media/Dgn7wrnV4AEJZqr.jpg)
 
 ## Overview
+- [How to ask a question](#how-to-ask-a-question)
 - [Timeout error](#timeout-error)
 - [Compiler error .irom0.text will not fit in region](#compiler-error-irom0text-will-not-fit-in-region)
 - [How to Reset / I forgot the password](#how-to-do-a-reset)
@@ -19,6 +20,9 @@
 - [Language doesn't change](#language-doesnt-change)
 - [Error writing/saving/reading file](#error-writingsavingreading-file)
 - [[AP] request: ... NOT FOUND](#ap-request--not-found)
+
+## How to ask a question
+I recommend you watch [THIS](https://www.youtube.com/watch?v=53zkBvL4ZB4) video before you post a new issue to ask something.  
 
 ## Timeout error
 A typical message you get in the web interface is the red `ERROR timeout loading file ...` message.  

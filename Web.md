@@ -4,7 +4,7 @@
 2) Connect to `pwned` with the password `deauther`.  
 3) Open 192.168.4.1 (or deauth.me)
 
-If you don't see a `pwned` network, fash the ESP8266 again. See [installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation) for more.  
+If you don't see a `pwned` network, flash the ESP8266 again. See [installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation) for more.  
 You can also look at the [Serial monitor](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial) for further debugging.  
 
 ## A Few Notes

@@ -31,9 +31,9 @@ You can find precompiled .bin files on the [release page](https://github.com/spa
 Use one of the following software to flash your ESP8266 with the .bin file.  
 
 ### Esptool
-Using the NodeMCU (or any similar development board), the flash location is 0x0000 and the mode is qio.  
+Using the NodeMCU (or any similar development board), the flash location is 0x0000 and the mode is dout.  
 `esptool.py -p /dev/ttyUSB0 write_flash -fm qio 0x0000 esp8266_deauther.ino.nodemcu.bin`  
-Where `/dev/ttyUSB0` is the COM port of your device, `write_flash` is telling the program to write to flash memory, `-fm qio` is mode qio, which is the mode for chips with 4MB or more, and `esp8266_deather.ino.nodemcu.bin` is the name of your .bin file. 
+Where `/dev/ttyUSB0` is the COM port of your device, `write_flash` is telling the program to write to flash memory, `-fm qio` is mode dout, which is the mode for chips with 4MB or more, and `esp8266_deather.ino.nodemcu.bin` is the name of your .bin file. 
 
 ### Flash Download Tools
 Espressif has an official GUI tool for Windows.  
@@ -109,7 +109,7 @@ If this doesn't help, try out different cables (some USB cables are only for cha
 Those are the recommended upload/compile settings for Arduino:
 ```
 Board: Generic ESP8266 Module  
-Flash Mode: DIO
+Flash Mode: DOUT
 Flash Frequency: 80 MHZ
 CPU Frequency: 160 MHz
 Flash Size: 1M (256K SPIFFS)
@@ -123,7 +123,7 @@ If you have a board with the ESP-07 (the one with the connector for an external 
 Putting the Upload Speed to 921600 (or other baud rates) gives you a higher upload speed but doesn't always work.  
 
 #### Flash Mode
-DIO should always work. It means Dual In-/Output.  
+DOUT should always work. It means Dual Output.  
 QIO (quad I/O) uses 4 instead of 2 pins and will make the flash faster. However, you won't be able to use GPIO 9 and 10 (SD2, SD3)! If you flash it with QIO and use those pins, it will crash without a warning.  
 More details on the different modes are descripted here: https://github.com/espressif/esptool/wiki/SPI-Flash-Modes
 

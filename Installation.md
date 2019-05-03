@@ -60,6 +60,8 @@ Go back to Operation and click Flash.
 - `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 - `http://phpsecu.re/esp8266/package_deauther_index.json` 
 
+(ARM specific package : `https://phpsecu.re/esp8266/arm/package_deauther_index.json`)
+
 ![External PICTURE adding board url](https://raw.githubusercontent.com/tobozo/Arduino/deauther/screenshots/board_manager_urls.jpg)
 
 2) Go to Tools -> Board -> Boards Manager, search "esp8266" and install `esp8266` first, then `arduino-esp8266-deauther`  

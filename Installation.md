@@ -28,7 +28,8 @@
 ## Flashing the firmware bin file
 
 You can find precompiled .bin files on the [release page](https://github.com/spacehuhn/esp8266_deauther/releases). Be sure to download the latest version. The 1 MB file should be good for most devices. If you have a NodeMCU with an ESP-12 you can also use the 4MB file. But all in all, it shouldn't matter that much.  
-Use one of the following software to flash your ESP8266 with the .bin file.  
+Use **one** of the following software to flash your ESP8266 with the .bin file.  
+If you're beginner, have a look at [Node2Deauther](#node2deauther).  
 
 ### Esptool
 Using the NodeMCU (or any similar development board), the flash location is 0x0000 and the mode is dout.  
@@ -40,6 +41,12 @@ Espressif has an official GUI tool for Windows.
 It has a lot of options and can be used for the ESP8266, ESP8285 and ESP32.  
 You can find it on Espressif's download page here: https://www.espressif.com/en/support/download/other-tools  
 (if the link changed, just search for `esp flash download tool`)  
+
+### Node2Deauther
+![Node2Deauther Screenshot](https://raw.githubusercontent.com/mrvodka007/n2d/master/Preview-IMG/ScreenShot1.PNG)  
+[mrvodka007](https://github.com/mrvodka007) created this user friendly all-in-one flasher tool.  
+It helps you go through the process step by step and also provides the drivers you'll need.  
+[https://github.com/mrvodka007/n2d](https://github.com/mrvodka007/n2d)
 
 ### Esptool-gui
 An easy to use GUI flasher for Windows and Mac: [esptool-gui](https://github.com/Rodmg/esptool-gui).  

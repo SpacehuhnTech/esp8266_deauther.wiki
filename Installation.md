@@ -65,7 +65,7 @@ Go back to Operation and click Flash.
 
 1) In Arduino go to File -> Preferences add *both* URLs in *Additional Boards Manager URLs*  
 - `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
-- `http://phpsecu.re/esp8266/package_deauther_index.json` 
+- `https://raw.githubusercontent.com/wiki/tobozo/Arduino/package_deauther_index.json` 
 
 (ARM specific package : `https://phpsecu.re/esp8266/arm/package_deauther_index.json`)
 

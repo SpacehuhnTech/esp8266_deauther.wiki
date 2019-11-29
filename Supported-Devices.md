@@ -58,7 +58,7 @@ Adafruit has a Feather board with the ESP8266 in their sore. Those are a bit mor
 ![Fake WEMOS Board 1](https://raw.githubusercontent.com/wiki/spacehuhn/esp8266_deauther/img/fake_wemos_1.jpg)
 ![Fake WEMOS Board 2](https://raw.githubusercontent.com/wiki/spacehuhn/esp8266_deauther/img/fake_wemos_2.jpg)
 
-You will find some cheaper boards that look like the official deuther boards but for lower prices. **I highly recommend to stay away from them!**  
+You will find some cheaper boards that look like the official deauther boards but for lower prices. **I highly recommend to stay away from them!**  
 These companies like to copy Travis Lin's (DSTIKE) designs, use my software and sell it as seemingly official Wemos boards!  
 Recently they started to label their boards as "TTGO". They don't put much effort into it, so the quality is often horrible and the PCB design very poor.  
 **DON'T SUPPORT THIS BEHAVIOUR!**  This is not how open source works! It hurts not only this project, but the whole cummunity around it!  

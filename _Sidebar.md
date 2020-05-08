@@ -55,6 +55,6 @@
 
 ### 7. [Writing Scripts](https://github.com/spacehuhn/esp8266_deauther/wiki/Writing-Scripts)
 
-### 8. [Settings](https://github.com/spacehuhn/esp8266_deauther/blob/master/settings.md)
+### 8. [Settings](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/settings.md)
 
-### 9. [Serial Commands](https://github.com/spacehuhn/esp8266_deauther/blob/master/serialcommands.md)
+### 9. [Serial Commands](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/serialcommands.md)

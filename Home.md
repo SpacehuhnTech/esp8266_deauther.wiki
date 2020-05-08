@@ -40,10 +40,10 @@ Common errors and how to solve them.
 ### [Projects](https://github.com/spacehuhn/esp8266_deauther/wiki/Projects)
 A collection of cool projects people made with the Deauther.  
 
-### [Settings](https://github.com/spacehuhn/esp8266_deauther/master/settings.md)
+### [Settings](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/settings.md)
 A list of all settings with a short description.  
 
-### [Serial Commands](https://github.com/spacehuhn/esp8266_deauther/blob/master/serialcommands.md)
+### [Serial Commands](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/serialcommands.md)
 A list of all supported commands for the command line interface with a short description.  
 
 ### [Writing Scripts](https://github.com/spacehuhn/esp8266_deauther/wiki/Writing-Scripts)

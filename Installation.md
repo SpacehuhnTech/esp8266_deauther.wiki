@@ -83,7 +83,7 @@ Go back to Operation and click Flash.
 
 6) Check your upload settings and press upload!
 
-7) You might want to adjust the display, LED and button configurations. You can do that in the `A_config.h` file (second tab in Arduino). You can also find predefined config files for certain boards in the [configs folder](https://github.com/spacehuhn/esp8266_deauther/tree/master/configs).  
+7) You might want to adjust the display, LED and button configurations. You can do that in the `A_config.h` file (second tab in Arduino). You can also find predefined configfor certain boards there: [A_config.h](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/esp8266_deauther/A_config.h#L7).  
 
 ## Installation tips and tricks
 These are some small tips that are beneficial for first time users of this software, and hopefully will make it more accessible and cause less headache when flashing the board.  

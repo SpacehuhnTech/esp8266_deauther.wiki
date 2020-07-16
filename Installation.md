@@ -63,19 +63,11 @@ Go back to Operation and click Flash.
 ## Compiling using Arduino IDE
 0) First you have to install and open the [Arduino IDE](https://www.arduino.cc/en/main/software).  
 
-1) In Arduino go to File -> Preferences add *both* URLs in *Additional Boards Manager URLs*  
-- `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
-- `https://raw.githubusercontent.com/wiki/tobozo/Arduino/package_deauther_index.json` 
+1) In Arduino go to File -> Preferences add *both* URLs in *Additional Boards Manager URLs* `https://raw.githubusercontent.com/SpacehuhnTech/arduino/main/package_spacehuhn_index.json`
 
-(ARM specific package : `https://phpsecu.re/esp8266/arm/package_deauther_index.json`)
+2) Go to Tools -> Board -> Boards Manager, search "deauther" and install `Deauther ESP8266 Boards`
 
-![External PICTURE adding board url](https://raw.githubusercontent.com/tobozo/Arduino/deauther/screenshots/board_manager_urls.jpg)
-
-2) Go to Tools -> Board -> Boards Manager, search "esp8266" and install `esp8266` first, then `arduino-esp8266-deauther`  
-![External PICTURE installing sdk](https://raw.githubusercontent.com/tobozo/Arduino/deauther/screenshots/board_manager_sdk.jpg)
-
-3) Select your board at Tools -> Board and be sure it is at `ESP8266 Deauther Modules` (and **not** at `ESP8266 Modules`)!  
-![External PICTURE select board](https://raw.githubusercontent.com/tobozo/Arduino/deauther/screenshots/screenshot_select_board.jpg)
+3) Select your board at Tools -> Board and be sure it is at `Deauther ESP8266 Boards` (and **not** at `ESP8266 Modules`)!  
 
 4) Download the source code for this project from the [releases page](https://github.com/spacehuhn/esp8266_deauther/releases). You can also clone the project to get the latest changes, but you will also get the latest bugs ;)
 

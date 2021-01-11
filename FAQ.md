@@ -48,11 +48,29 @@ Most of the time it's caused by the user selecting 512kb flash size, which is th
 Arduino usually prints a very long and unreadable compiler error message, but don't let it confuse you. Most of those are warnings rather than errors.
 
 ## How to do a Reset
-If you just want to reset the settings you can open a serial connection and type in `reset`.  
-The easiest way to do that is using the Arduino Serial monitor. The baudrate is `115200` with `Newline`.  
-To erase the Deauther script including the WiFi credentials and everything that is saved in the SPIFFS, use our reset sketch:
-https://github.com/spacehuhn/esp8266_deauther/tree/master/Reset_Sketch  
-You can either compile and flash the .ino file with Arduino or flash one of the .bin files.  
+
+To reset the settings, you have following methods to choose from: 
+
+__1st Method: Via Serial:__  
+  1. Install and open Arduino IDE. 
+  2. Connect your ESP8266 board and select it's port (`Tools > `Port`). 
+  3. Open the serial monitor (`Tools` > `Serial Monitor`). 
+  4. Make sure it's set to a baudrate of `115200` and `Newline` (in the bottom right). 
+  5. Type `reset` and click send.  
+
+__2nd Method: Using the reset sketch:__  
+  Flash this firmware onto your ESP8266, it will override all memory including the settings:
+  https://github.com/spacehuhn/esp8266_deauther/tree/master/Reset_Sketch  
+  (You can chose a .bin file or use the .ino file for Arduino IDE).  
+
+__3rd Method: Reinstalling deauther firmware:__  
+  Follow the installation guide to flash the latest deauther firmware using Arduino IDE:  
+  https://github.com/SpacehuhnTech/esp8266_deauther/wiki/Installation#compiling-using-arduino-ide  
+  And make sure to select `Tools` > `Erase Flash` > `All Flash Contents` before clicking upload.  
+
+__4th Method: Reset via GPIO-0 - since version 2.6.0:__  
+  If you're running a deauther firmware version 2.6.0 or newer, you can connect GPIO 0 (or D3) to GND for 5 seconds until the LED turns blue.  
+  Some development boards have a so called "flash button". It's connected to GPIO 0, so you can simply press that for 5 seconds.  
 
 ## 5GHz Support
 The ESP8266 supports 2.4GHz WiFi, which is already very impressive if you think about how small, powerful, accessible and affordable this system on a chip is!  

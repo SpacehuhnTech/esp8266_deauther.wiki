@@ -61,21 +61,26 @@ Go back to Operation and click Flash.
 ⚠️ The NodeMCU Flasher is outdated and can be buggy. If it doesn't work, just try flashing it again and see the [Installation tips and tricks](#installation-tips-and-tricks).  
 
 ## Compiling using Arduino IDE
+
 0) First you have to install and open the [Arduino IDE](https://www.arduino.cc/en/main/software).  
 
-1) In Arduino go to File -> Preferences add *both* URLs in *Additional Boards Manager URLs* `https://raw.githubusercontent.com/SpacehuhnTech/arduino/main/package_spacehuhn_index.json`
+1) [Download](https://github.com/SpacehuhnTech/esp8266_deauther/archive/v2.zip) the source code for this project.
 
-2) Go to Tools -> Board -> Boards Manager, search "deauther" and install `Deauther ESP8266 Boards`
+2) Extract the whole .zip file, navigate to esp8266_deauther and open `esp8266_deauther.ino` with Arduino.
 
-3) Select your board at Tools -> Board and be sure it is at `Deauther ESP8266 Boards` (and **not** at `ESP8266 Modules`)!  
+3) In Arduino go to `File` > `Preferences` add this URL to the `Additional Boards Manager URLs`: `https://raw.githubusercontent.com/SpacehuhnTech/arduino/main/package_spacehuhn_index.json`
 
-4) Download the source code for this project from the [releases page](https://github.com/spacehuhn/esp8266_deauther/releases). You can also clone the project to get the latest changes, but you will also get the latest bugs ;)
+4) Go to `Tools` > `Board` > `Boards Manager`, search `deauther` and install `Deauther ESP8266 Boards`
 
-5) Extract the whole .zip file, navigate to esp8266_deauther and open esp8266_deauther.ino with Arduino.
+5) Select your board at `Tools` > `Board` and be sure it is at `Deauther ESP8266 Boards` (and **not** at `ESP8266 Modules`)!  
 
-6) Check your upload settings and press upload!
+6) Depending on your board, you might have to select a configuration setting at `Tools` > `Deauther Config`
 
-7) If you like to add a display, LED or buttons, follow the [Setup Display & Buttons](https://github.com/SpacehuhnTech/esp8266_deauther/wiki/Setup-Display-&-Buttons#setup-display--buttons) guide.  
+7) If you need to reset the settings from a prior installation, make sure to select `Tools` > `Erase Flash` > `All Flash Contents`
+
+8) If you like to add a display, LED or buttons, follow the [Setup Display & Buttons](https://github.com/SpacehuhnTech/esp8266_deauther/wiki/Setup-Display-&-Buttons#setup-display--buttons) guide.  
+
+9) Check your upload settings and press upload!
 
 ## Installation tips and tricks
 These are some small tips that are beneficial for first time users of this software, and hopefully will make it more accessible and cause less headache when flashing the board.  

@@ -164,17 +164,22 @@ By default the LED on GPIO 16 (NodeMCU on-board LED) and the LED on GPIO 2 (ESP-
 ## Adjust code
 
 Now that your setup is done, you have to make some changes to the code.  
-See [Installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#compiling-using-arduino-ide) on how to compile and upload code using Arduino.  
 
-1) Open Arduino and go to `A_config.h` (second tab)
+1) See [Installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#compiling-using-arduino-ide) on how to compile and flash this project using Arduino.  
 
-2) Change all the `#define` settings according to your setup. The default settings are for the [I2C example setup](#example-setup-with-spi-oled), just without the Neopixel LED. Be sure not to confuse the GPIO pins with the NodeMCU pins (D0,D1...)! You can find the NodeMCU pinout above.  
+2) In Arduino under `tools` > `Deauther Config` select `Display Example I2C` or `Display Example SPI` depending on your setup
 
-3) Don't forget to change `#define USE_DIPLAY false` to `#define USE_DIPLAY true`
+3) In Arduino and open the `A_config.h` file (second tab)
 
-4) Upload your code and test it
+4) Scroll down to [`#if defined(DISPLAY_EXAMPLE_I2C)`](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/esp8266_deauther/A_config.h#L64) or [`#elif defined(DISPLAY_EXAMPLE_SPI)`](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/esp8266_deauther/A_config.h#L90). 
 
-5) Save a copy of the `A_config.h` file so it's easy for you to update the software later.
+5) If you used other pins than mentioned in the example setup above, this is where you can change them.  
+For example, you might need to change `#define SH1106_I2C` to `#define SSD1306_I2C` depending on the type of display you are using.  
+Or `#define SH1106_SPI` to `#define SSD1306_SPI` if you're using a SPI display.  
+
+6) In Arduino under `tools` > `Erase Flash` select `All Flash Contents`. This will make sure your changes are applied and override any old settings.  
+
+7) Now make sure you selected the correct port and upload! If something isn't working correctly, check the connections and your adjustments from step 5.
 
 ## Testing everything
 

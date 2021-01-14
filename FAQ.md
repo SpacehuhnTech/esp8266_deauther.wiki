@@ -53,7 +53,7 @@ To reset the settings, you have following methods to choose from:
 
 __1st Method: Via Serial:__  
   1. Install and open Arduino IDE. 
-  2. Connect your ESP8266 board and select it's port (`Tools > `Port`). 
+  2. Connect your ESP8266 board and select it's port (`Tools` > `Port`). 
   3. Open the serial monitor (`Tools` > `Serial Monitor`). 
   4. Make sure it's set to a baudrate of `115200` and `Newline` (in the bottom right). 
   5. Type `reset` and click send.  

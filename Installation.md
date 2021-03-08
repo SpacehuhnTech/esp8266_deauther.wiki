@@ -43,8 +43,8 @@ You can find it on Espressif's download page here: https://www.espressif.com/en/
 (if the link changed, just search for `esp flash download tool`)  
 
 ### Node2Deauther
-![Node2Deauther Screenshot](https://raw.githubusercontent.com/mrvodka007/n2d/master/Preview-IMG/ScreenShot1.PNG)  
-[mrvodka007](https://github.com/mrvodka007) created this user friendly all-in-one flasher tool.  
+![Node2Deauther Screenshot](https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-main.png)  
+[realmrvodka](https://github.com/realmrvodka/n2d/) created this user friendly all-in-one flasher tool.  
 It helps you go through the process step by step and also provides the drivers you'll need.  
 [https://github.com/mrvodka007/n2d](https://github.com/mrvodka007/n2d)
 

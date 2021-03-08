@@ -44,9 +44,9 @@ You can find it on Espressif's download page here: https://www.espressif.com/en/
 
 ### Node2Deauther
 ![Node2Deauther Screenshot](https://raw.githubusercontent.com/realmrvodka/n2d/master/github/n2d-main.png)  
-[realmrvodka](https://github.com/realmrvodka/n2d/) created this user friendly all-in-one flasher tool.  
+[realmrvodka](https://github.com/realmrvodka/) created this user friendly all-in-one flasher tool.  
 It helps you go through the process step by step and also provides the drivers you'll need.  
-[https://github.com/mrvodka007/n2d](https://github.com/mrvodka007/n2d)
+[https://github.com/realmrvodka/n2d/](https://github.com/realmrvodka/n2d/)
 
 ### Esptool-gui
 An easy to use GUI flasher for Windows and Mac: [esptool-gui](https://github.com/Rodmg/esptool-gui).  

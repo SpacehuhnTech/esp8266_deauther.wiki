@@ -1,53 +1,38 @@
-# ESP8266 Deauther 2.0
+# ESP8266 Deauther
 
-<p align="center"><img alt="logo" src="https://raw.githubusercontent.com/wiki/spacehuhn/esp8266_deauther/img/deauther_logo.png" width="200"></p>
+<img src='https://deauther.com/img/logo.png' alt='Deauther Logo' width='200' />
 
-<p align="center">
-🐦 <a href="https://twitter.com/spacehuhn">Twitter</a>
-| 📺 <a href="https://www.youtube.com/channel/UCFmjA6dnjv-phqrFACyI8tw">YouTube</a>
-| 🌍 <a href="https://spacehuhn.de">spacehuhn.de</a><br/>
-<br />
-<b>Support the development of this project by purchasing one of the <a href="https://github.com/spacehuhn/esp8266_deauther/wiki/Supported-Devices">official deauther boards</a>.<br/>Or become a patron on <a href="https://patreon.com/spacehuhn" target="_blank">patreon.com/spacehuhn</a>.<br>
-Also available: <a href="https://www.tindie.com/products/Spacehuhn/spacehuhn-stickers/">Stickers</a></b>!
-</p>
-<br>
+**Scan for WiFi devices, block selected connections, create dozens of networks and confuse WiFi scanners.**
 
-⚠️ Please note that this Wiki isn't 100% completed yet. Some pages don't exist yet and some have incomplete information. We will add more content over time 😃. If you can't find the information you're looking for, you can always ask in the [issue section](https://github.com/spacehuhn/esp8266_deauther/issues).  
+## New Documentation
 
-### [Supported Devices](https://github.com/spacehuhn/esp8266_deauther/wiki/Supported-Devices)
-What devices are supported and what you have to look at when buying them.  
+This Wiki is outdated!
+Please visit [Deauther.com](https://deauther.com) for information about this project.  
+Here are some quick links:
 
-### [Installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation)
-How to install the software on your ESP8266.  
-- [Flashing the firmware .bin file](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#flashing-the-firmware-bin-file)
-- [Compiling using Arduino IDE](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#compiling-using-arduino-ide)
-- [Installation Tips and Tricks](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#installation-tips-and-tricks)
+* [Buy](https://deauther.com/docs/buy)
+* [Download](https://deauther.com/docs/download)
+* [DIY Tutorial](https://deauther.com/docs/category/diy-tutorial)
+* [Usage](https://deauther.com/docs/category/usage)
+* [FAQ](https://deauther.com/docs/faq)
 
-### [Setup Display & Buttons](https://github.com/spacehuhn/esp8266_deauther/wiki/Setup-Display-&-Buttons)
-How to setup the display, buttons and LED.  
+## Password
 
-### [Usage](https://github.com/spacehuhn/esp8266_deauther/wiki/Usage)
-- 📳 [Web](https://github.com/spacehuhn/esp8266_deauther/wiki/Web)
-- 🎦 [Display](https://github.com/spacehuhn/esp8266_deauther/wiki/Display)
-- 🔡 [Serial](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial)
+The password for `pwned` is `deauther`
 
-### [Troubleshooting](https://github.com/spacehuhn/esp8266_deauther/wiki/Troubleshooting)
-Common errors and how to solve them.  
+## About this Project
 
-### [FAQ](https://github.com/spacehuhn/esp8266_deauther/wiki/FAQ) 
-❓ Frequently asked questions.  
+This firmware allows you to easily perform a variety of actions to test 802.11 networks using an [ESP8266](https://www.espressif.com/en/products/socs/esp8266). It's also a great project for learning about WiFi, microcontrollers, Arduino, hacking and electronics/programming in general.  
 
-### [Projects](https://github.com/spacehuhn/esp8266_deauther/wiki/Projects)
-A collection of cool projects people made with the Deauther.  
+The deauthentication attack is the main feature, which can be used to disconnect devices from their WiFi network.  
+Although this denial-of-service attack is nothing new, a lot of devices are still vulnerable to it. Luckily this is slowly changing with more WiFi 6 enabled devices being used. But a lot of outdated WiFi devices remain in place, for example in cheap IoT hardware.
+With an ESP8266 Deauther, you can easily test this attack on your 2.4GHz WiFi network/devices and see whether it's successful or not. And if it is, you know you should upgrade your network.
 
-### [Settings](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/settings.md)
-A list of all settings with a short description.  
+## Disclaimer
 
-### [Serial Commands](https://github.com/SpacehuhnTech/esp8266_deauther/blob/v2/serialcommands.md)
-A list of all supported commands for the command line interface with a short description.  
+This project is a proof of concept for testing and educational purposes.  
+Neither the ESP8266, nor its SDK was meant or built for such purposes. **Bugs can occur!**  
 
-### [Writing Scripts](https://github.com/spacehuhn/esp8266_deauther/wiki/Writing-Scripts)
-How to make use of the simple scripting system.  
-
-### [Development](https://github.com/spacehuhn/esp8266_deauther/wiki/Development)
-How to change the code for your needs.  
+**Use it only against your own networks and devices!**  
+Please check the legal regulations in your country before using it.  
+We don't take any responsibility for what you do with this program.  
